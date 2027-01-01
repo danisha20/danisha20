@@ -1,6 +1,6 @@
 ### Hello World, I am Daniela! 👋 
 
-I am passionate about Data and Machine Learning and I am learning every day 👩🏻‍💻.  
+I am passionate about Data and AI application and I am learning every day 👩🏻‍💻.  
 
 - 📫 You can reach me at: https://www.linkedin.com/in/daniela-g-791b8960/ ...
 Feel free to send me a message.  Let's see how we can collaborate in a project.
